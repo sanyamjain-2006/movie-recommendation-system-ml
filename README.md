@@ -161,7 +161,7 @@ movie-recommendation-system-ml
 ## Step 1: Clone Repository
 
 ```id="pykbjn"
-git clone https://github.com/yourusername/movie-recommendation-system-ml
+git clone https://github.com/sanyamjain-2006/movie-recommendation-system-ml
 ```
 
 ---
